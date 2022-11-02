@@ -24,7 +24,9 @@ De code:
 Layout 5, 6, 7 en 8:
 <br>
 
-![WhatsApp Image 2022-10-26 at 10 58 01 AM](https://user-images.githubusercontent.com/112856001/197983295-ec120ea9-7542-4542-a15a-42e653333144.jpeg)
+![5678 layout](https://user-images.githubusercontent.com/112856001/199548927-e5eb4bc3-c17a-4edb-b230-e8a84e47efc0.jpeg)
+
+
 <br>
 De code:
 <br>
